@@ -73,8 +73,8 @@ in {
 
     # Ensure the writable directories exists
     systemd.tmpfiles.rules = [
-      "d ${configDir} 0755 root root -"
-      "d /var/log/asus-numberpad-driver 0755 root root -"
+      "d ${configDir} 0777 root root -"
+      "d /var/log/asus-numberpad-driver 0777 root root -"
     ];
 
     # Write the configuration file to the writable directory
